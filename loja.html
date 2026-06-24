@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Loja | Gym Class Heroes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="https://kit.fontawesome.com/bbbcf7a5de.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Imagens/imglogo.png" alt="Gym Class Heroes Logo">
+    </div>
+    <h1 class="titulo">Store</h1>
+
+    <div class="nav">
+        <a href="index.html" class="nav-btn"><i class="fa-solid fa-house"></i><span>Homepage</span></a>
+        <a href="sobre.html" class="nav-btn"><i class="fa-solid fa-music"></i><span>About/Band</span></a>
+        <a href="albuns.html" class="nav-btn"><i class="fa-solid fa-record-vinyl"></i><span>Soundtracks</span></a>
+        <a href="tour.html" class="nav-btn"><i class="fa-solid fa-ticket"></i><span>Concerts</span></a>
+        <a href="contactos.html" class="nav-btn"><i class="fa-solid fa-address-book"></i><span>Contacts</span></a>
+        
+    </div>
+</header>
+
+<main class="loja-main">
+    <section id="filter-section" class="loja-section">
+        <h2 class="loja-title">Filtrar por Categoria</h2>
+        <select id="category-filter" class="loja-select">
+            <option value="">Todas as Categorias</option>
+        </select>
+    </section>
+
+    <section id="product-list" class="loja-section loja-products">
+        <!-- Produtos via JS -->
+    </section>
+
+    <section id="order-form" class="loja-section loja-form-section">
+        <h2 class="loja-title">Calcular Valor Total</h2>
+        <form id="calc-form" class="loja-form">
+            <label for="product">Escolha um produto:</label>
+            <select id="product" name="product" class="loja-select">
+                <!-- Produtos via JS -->
+            </select>
+
+            <label for="quantity">Quantidade:</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" class="loja-input">
+
+            <button type="button" id="calculate" class="loja-btn">Calcular Valor</button>
+        </form>
+
+        <div id="total-value" class="loja-total">
+            <!-- Total via JS -->
+        </div>
+    </section>
+</main>
+
+<div id="lightbox" class="loja-lightbox" style="display:none;">
+    <div class="lightbox-content">
+        <span class="close-btn">&times;</span>
+        <h2 id="lightbox-title"></h2>
+        <img id="lightbox-image" src="" alt="">
+        <p id="lightbox-description"></p>
+        <p id="lightbox-price"></p>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Gym Class Heroes</h3>
+        <p>Official Fan Website — Made by Luis</p>
+
+        <div class="footer-socials">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+            <a href="#"><i class="bi bi-spotify"></i></a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    let catalogData = null;
+
+function renderCategories(categories) {
+    const select = document.getElementById('category-filter');
+    categories.forEach(cat => {
+        const opt = document.createElement('option');
+        opt.value = cat.id;
+        opt.textContent = cat.name;
+        select.appendChild(opt);
+    });
+}
+
+function renderProducts(products) {
+    const list = document.getElementById('product-list');
+    list.innerHTML = '';
+
+    products.forEach(prod => {
+        const card = document.createElement('article');
+        card.className = 'loja-product-card';
+
+        card.innerHTML = `
+            <div class="loja-product-image-wrap">
+                <img src="${prod.image}" alt="${prod.name}">
+            </div>
+            <div class="loja-product-info">
+                <h3>${prod.name}</h3>
+                <p class="loja-product-price">${Number(prod.price).toFixed(2)} €</p>
+                <p class="loja-product-short">${prod.description}</p>
+                <button class="loja-btn detalhes-btn" data-id="${prod.id}">Ver Detalhes</button>
+            </div>
+        `;
+
+        list.appendChild(card);
+    });
+
+    attachDetailsEvents(products);
+}
+
+function renderProductSelect(products) {
+    const select = document.getElementById('product');
+    select.innerHTML = '<option value="">-- Selecione um produto --</option>';
+
+    products.forEach(prod => {
+        const opt = document.createElement('option');
+        opt.value = prod.id;
+        opt.textContent = `${prod.name} (${Number(prod.price).toFixed(2)} €)`;
+        select.appendChild(opt);
+    });
+}
+
+function attachDetailsEvents(products) {
+    const buttons = document.querySelectorAll('.detalhes-btn');
+    const lightbox = document.getElementById('lightbox');
+    const lbTitle = document.getElementById('lightbox-title');
+    const lbImg = document.getElementById('lightbox-image');
+    const lbDesc = document.getElementById('lightbox-description');
+    const lbPrice = document.getElementById('lightbox-price');
+    const closeBtn = document.querySelector('.close-btn');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const id = btn.dataset.id;
+            const prod = products.find(p => p.id === id);
+            if (!prod) return;
+
+            lbTitle.textContent = prod.name;
+            lbImg.src = prod.image;
+            lbImg.alt = prod.name;
+            lbDesc.textContent = prod.description;
+            lbPrice.textContent = `Preço: ${Number(prod.price).toFixed(2)} €`;
+
+            lightbox.style.display = 'flex';
+        });
+    });
+
+    closeBtn.addEventListener('click', () => {
+        lightbox.style.display = 'none';
+    });
+
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+            lightbox.style.display = 'none';
+        }
+    });
+}
+
+function applyFilter() {
+    if (!catalogData) return;
+    const cat = document.getElementById('category-filter').value;
+    let filtered = catalogData.products;
+
+    if (cat) {
+        filtered = filtered.filter(p => p.category === cat);
+    }
+
+    renderProducts(filtered);
+}
+
+function setupCalcForm() {
+    const btn = document.getElementById('calculate');
+    const totalDiv = document.getElementById('total-value');
+
+    btn.addEventListener('click', () => {
+        if (!catalogData) return;
+
+        const productId = document.getElementById('product').value;
+        const quantity = Number(document.getElementById('quantity').value);
+
+        if (!productId) {
+            totalDiv.textContent = 'Por favor, selecione um produto.';
+            totalDiv.classList.add('loja-total-error');
+            return;
+        }
+
+        if (!quantity || quantity < 1) {
+            totalDiv.textContent = 'A quantidade deve ser um número positivo.';
+            totalDiv.classList.add('loja-total-error');
+            return;
+        }
+
+        const prod = catalogData.products.find(p => p.id === productId);
+        if (!prod) {
+            totalDiv.textContent = 'Produto inválido.';
+            totalDiv.classList.add('loja-total-error');
+            return;
+        }
+
+        const price = Number(prod.price);
+        const total = price * quantity;
+
+        totalDiv.classList.remove('loja-total-error');
+        totalDiv.innerHTML = `
+            <p><strong>Produto:</strong> ${prod.name}</p>
+            <p><strong>Quantidade:</strong> ${quantity}</p>
+            <p><strong>Total:</strong> ${total.toFixed(2)} €</p>
+        `;
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    const filterSelect = document.getElementById('category-filter');
+    if (!filterSelect) return;
+
+    fetch('catalog.json')
+        .then(res => res.json())
+        .then(data => {
+            catalogData = data;
+            renderCategories(data.categories);
+            renderProducts(data.products);
+            renderProductSelect(data.products);
+        })
+        .catch(err => {
+            console.error('Erro ao carregar catalog.json', err);
+            const list = document.getElementById('product-list');
+            if (list) list.textContent = 'Erro ao carregar catálogo.';
+        });
+
+    filterSelect.addEventListener('change', applyFilter);
+    setupCalcForm();
+});
+</script>
+</body>
+</html>

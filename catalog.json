@@ -1,0 +1,130 @@
+{
+  "categories": [
+    { "id": "cds", "name": "CDs & Vinis" },
+    { "id": "merch", "name": "Merchandise" }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "As Cruel As School Children (Vinil)",
+      "description": "Vinil oficial do álbum 'As Cruel As School Children'.",
+      "price": "18.40",
+      "category": "cds",
+      "image": "Imagens/vinyl2.jpg"
+    },
+    {
+      "id": "2",
+      "name": "The Papercut Chronicles (Vinil)",
+      "description": "Vinil raro do álbum 'The Papercut Chronicles'.",
+      "price": "36.80",
+      "category": "cds",
+      "image": "Imagens/vinyl4.jpg"
+    },
+    {
+      "id": "3",
+      "name": "The Papercut Chronicles II (Vinil)",
+      "description": "Vinil oficial do álbum 'The Papercut Chronicles II'.",
+      "price": "36.80",
+      "category": "cds",
+      "image": "Imagens/vinyl5.webp"
+    },
+    {
+      "id": "4",
+      "name": "The Quilt (Vinil)",
+      "description": "Vinil do álbum 'The Quilt', edição colecionador.",
+      "price": "27.60",
+      "category": "cds",
+      "image": "Imagens/vinyl3.webp"
+    },
+
+    {
+      "id": "11",
+      "name": "For The Kids (CD)",
+      "description": "CD oficial do álbum 'For The Kids'.",
+      "price": "9.19",
+      "category": "cds",
+      "image": "Imagens/cd1.jpg"
+    },
+    {
+      "id": "12",
+      "name": "As Cruel As School Children (CD)",
+      "description": "CD oficial do álbum 'As Cruel As School Children'.",
+      "price": "18.39",
+      "category": "cds",
+      "image": "Imagens/cd2.jpg"
+    },
+    {
+      "id": "13",
+      "name": "The Quilt (CD)",
+      "description": "CD oficial do álbum 'The Quilt'.",
+      "price": "18.39",
+      "category": "cds",
+      "image": "Imagens/cd3.jpg"
+    },
+    {
+      "id": "14",
+      "name": "The Papercut Chronicles (CD)",
+      "description": "CD oficial do álbum 'The Papercut Chronicles'.",
+      "price": "22.99",
+      "category": "cds",
+      "image": "Imagens/cd4.jpg"
+    },
+    {
+      "id": "15",
+      "name": "The Papercut Chronicles II (CD)",
+      "description": "CD oficial do álbum 'The Papercut Chronicles II'.",
+      "price": "22.99",
+      "category": "cds",
+      "image": "Imagens/cd5.webp"
+    },
+
+    {
+      "id": "5",
+      "name": "T-Shirt Oficial (Modelo 1)",
+      "description": "T-shirt oficial inspirada nos modelos vendidos em Merchbar.",
+      "price": "7.36",
+      "category": "merch",
+      "image": "Imagens/tshirtel1.webp"
+    },
+    {
+      "id": "6",
+      "name": "T-Shirt Oficial (Modelo 2)",
+      "description": "T-shirt oficial com design alternativo.",
+      "price": "11.04",
+      "category": "merch",
+      "image": "Imagens/tshirtel2.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Hoodie Oficial",
+      "description": "Hoodie oficial da banda, inspirado nos modelos vendidos em Backstreetmerch.",
+      "price": "18.30",
+      "category": "merch",
+      "image": "Imagens/hoodie1.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Hoodie Limited Edition (Modelo 1)",
+      "description": "Hoodie edição limitada, inspirado em coleções raras.",
+      "price": "23.00",
+      "category": "merch",
+      "image": "Imagens/hoodie2.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Hoodie Limited Edition (Modelo 2)",
+      "description": "Hoodie edição limitada premium.",
+      "price": "36.80",
+      "category": "merch",
+      "image": "Imagens/hoodie3.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Poster Vintage",
+      "description": "Poster vintage inspirado em designs encontrados em plataformas de colecionadores.",
+      "price": "1.00",
+      "category": "merch",
+      "image": "Imagens/flyer1.jpg"
+    }
+  ]
+}

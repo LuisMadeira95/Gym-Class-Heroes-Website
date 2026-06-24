@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Class Heroes — Contacts</title>
+
+    <!-- Title font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="https://kit.fontawesome.com/bbbcf7a5de.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Imagens/imglogo.png" alt="Gym Class Heroes Logo">
+    </div>
+
+    <h1 class="titulo">Contacts</h1>
+
+    <nav class="nav">
+        <a href="index.html" class="nav-btn"><i class="fa-solid fa-house"></i><span>Homepage</span></a>
+        <a href="sobre.html" class="nav-btn"><i class="fa-solid fa-music"></i><span>About/Band</span></a>
+        <a href="albuns.html" class="nav-btn"><i class="fa-solid fa-record-vinyl"></i><span>Soundtracks</span></a>
+        <a href="tour.html" class="nav-btn"><i class="fa-solid fa-ticket"></i><span>Concerts</span></a>
+        <a href="loja.html" class="nav-btn"><i class="fa-solid fa-shop"></i><span>Store</span></a>
+    </nav>
+</header>
+
+<main class="contact-main">
+
+    <!-- Hero -->
+    <section class="contact-hero">
+        <h2 class="contact-title">Contacts</h2>
+        <p class="contact-subtitle">Come speak to us! We're always ready to listen!</p>
+    </section>
+
+    <!-- Layout -->
+    <section class="contact-wrapper">
+
+        <!-- FORM -->
+        <div class="contact-form">
+            <h3 class="contact-heading">Send us a message</h3>
+
+            <form id="contactForm" novalidate>
+
+                <div class="contact-field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" class="contact-input">
+                </div>
+
+                <div class="contact-field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="contact-input">
+                </div>
+
+                <div class="contact-field">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" class="contact-input">
+                </div>
+
+                <div class="contact-field">
+                    <label for="cellphone">Cellphone</label>
+                    <input type="text" id="cellphone" class="contact-input" maxlength="9">
+                </div>
+
+                <div class="contact-field">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" class="contact-input">
+                </div>
+
+                <div class="contact-field">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="contact-textarea" maxlength="500"></textarea>
+                </div>
+
+                <button type="submit" class="contact-btn">Send</button>
+
+                <p id="contact-success" class="contact-success">Message sent successfully!</p>
+            </form>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info">
+            <h3 class="contact-heading">Contact Information</h3>
+
+            <p><i class="fa-solid fa-envelope"></i> geral@gymclassheroes.com</p>
+            <p><i class="fa-solid fa-phone"></i> +351 912 345 678</p>
+            <p><i class="fa-solid fa-location-dot"></i> New York, USA</p>
+
+            <div class="contact-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+
+            <div class="contact-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.958986343351!2d-9.160203923556!3d38.73694697175967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19331d4f3f2f3b%3A0x400ebbde49036d0!2sLisboa!5e0!3m2!1spt-PT!2spt!4v1710000000000"
+                    width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Gym Class Heroes</h3>
+        <p>Official Fan Website — Made by Luis</p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/gymclassheroes/" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/gymclassheroes/" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/user/gymclassheroes" target="_blank"><i class="bi bi-youtube"></i></a>
+            <a href="https://open.spotify.com/intl-pt/artist/4IJczjB0fJ04gs4uvP0Fli" target="_blank"><i class="bi bi-spotify"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/scripts.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Class Heroes — Tour</title>
+
+    <!-- Title font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="https://kit.fontawesome.com/bbbcf7a5de.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Imagens/imglogo.png" alt="Gym Class Heroes Logo">
+    </div>
+
+    <h1 class="titulo">Tour</h1>
+
+    <nav class="nav">
+        <a href="index.html" class="nav-btn" target="_self"><i class="fa-solid fa-house"></i><span>Homepage</span></a>
+        <a href="sobre.html" target="_self" class="nav-btn"><i class="fa-solid fa-music"></i><span>About/Band</span></a>
+        <a href="albuns.html" target="_self" class="nav-btn"><i class="fa-solid fa-record-vinyl"></i><span>Soundtracks</span></a>
+        <a href="loja.html" target="_self" class="nav-btn"><i class="fa-solid fa-shop"></i><span>Store</span></a>
+        <a href="contactos.html" class="nav-btn"><i class="fa-solid fa-address-book"></i><span>Contacts</span></a>
+    </nav>
+</header>
+
+<main class="tour-main">
+
+    <!-- Hero / Intro -->
+    <section class="tour-hero">
+        <h2 class="tour-title">Upcoming 2026 Tour</h2>
+        <p class="tour-subtitle">
+            The band is back on stage in 2026.<br>
+            New dates, new cities, the same energy.
+        </p>
+    </section>
+
+    <!-- Upcoming shows -->
+    <section class="tour-section">
+        <h3 class="tour-section-title">Upcoming Dates</h3>
+
+        <div class="tour-grid">
+
+            <!-- RENO -->
+            <article class="tour-card" style="background-image: url('Imagens/reno.jpg');">
+                <div class="tour-card-overlay">
+                    <span class="tour-badge tour-badge-new">NEW</span>
+                    <p class="tour-date">Saturday, July 11, 2026</p>
+                    <h4 class="tour-city">Reno, NV</h4>
+                    <p class="tour-venue">J Resort's Festival Grounds</p>
+                    <p class="tour-event">JMF Presents "Now or Never"</p>
+                    <a class="tour-btn" href="https://www.shazamconcerts.com" target="_blank">
+                        Tickets & Info
+                    </a>
+                </div>
+            </article>
+
+            <!-- ALBERTVILLE -->
+            <article class="tour-card" style="background-image: url('Imagens/albertville.jpg');">
+                <div class="tour-card-overlay">
+                    <span class="tour-badge tour-badge-festival">FESTIVAL</span>
+                    <p class="tour-date">Saturday, August 1, 2026</p>
+                    <h4 class="tour-city">Albertville, AL</h4>
+                    <p class="tour-venue">Sand Mountain Park & Amphitheater</p>
+                    <p class="tour-event">Make More mEMOries Fest<br>feat. The Maine & Motion City Soundtrack</p>
+                    <a class="tour-btn" href="https://www.ticketmaster.com" target="_blank">
+                        Tickets & Info
+                    </a>
+                </div>
+            </article>
+
+            <!-- CARLSTADT -->
+            <article class="tour-card" style="background-image: url('Imagens/carlstadt.jpg');">
+                <div class="tour-card-overlay">
+                    <span class="tour-badge tour-badge-limited">LIMITED</span>
+                    <p class="tour-date">Friday, September 25, 2026</p>
+                    <h4 class="tour-city">Carlstadt, NJ</h4>
+                    <p class="tour-venue">Bolero Snort Brewery</p>
+                    <p class="tour-event">Bolero Block Party</p>
+                    <a class="tour-btn" href="https://www.bandsintown.com" target="_blank">
+                        Tickets & Info
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Past / recent dates -->
+    <section class="tour-section tour-past">
+        <h3 class="tour-section-title">Past / Recent Spring Dates</h3>
+
+        <div class="tour-grid">
+
+            <!-- WASHINGTON -->
+            <article class="tour-card tour-card-past" style="background-image: url('Imagens/washington.jpg');">
+                <div class="tour-card-overlay">
+                    <span class="tour-badge tour-badge-special">SPECIAL</span>
+                    <p class="tour-date">Saturday, June 13 & Sunday, June 14, 2026</p>
+                    <h4 class="tour-city">Washington, DC</h4>
+                    <p class="tour-venue">Spring Shows</p>
+                    <p class="tour-event">Special Spring Dates</p>
+                </div>
+            </article>
+
+            <!-- LONG BEACH -->
+            <article class="tour-card tour-card-past" style="background-image: url('Imagens/longbeach.jpg');">
+                <div class="tour-card-overlay">
+                    <span class="tour-badge tour-badge-festival">FESTIVAL</span>
+                    <p class="tour-date">Saturday, July 25 & Sunday, July 26, 2026</p>
+                    <h4 class="tour-city">Long Beach, CA</h4>
+                    <p class="tour-venue">Vans Warped Tour</p>
+                    <p class="tour-event">Festival Appearance</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="tour-section tour-request">
+        <h3 class="tour-section-title">Want us in your city?</h3>
+        <p class="tour-request-text">
+            No dates near you yet? Let us know where you’d like to see the band live.
+        </p>
+        <button class="tour-request-btn" type="button">
+            Request a Show
+        </button>
+    </section>
+    
+
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Gym Class Heroes</h3>
+        <p>Official Fan Website — Made by Luis</p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/gymclassheroes/" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/gymclassheroes/" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/user/gymclassheroes" target="_blank"><i class="bi bi-youtube"></i></a>
+            <a href="https://open.spotify.com/intl-pt/artist/4IJczjB0fJ04gs4uvP0Fli" target="_blank"><i class="bi bi-spotify"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/scripts.js"></script>
+
+</body>
+</html>

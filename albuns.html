@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Soundtracks | Gym Class Heroes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/bbbcf7a5de.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Imagens/imglogo.png" alt="Gym Class Heroes Logo">
+    </div>
+    <h1 class="titulo">Soundtracks</h1>
+
+    <div class="nav">
+        <a href="index.html" class="nav-btn"><i class="fa-solid fa-house"></i><span>Homepage</span></a>
+        <a href="sobre.html" class="nav-btn"><i class="fa-solid fa-music"></i><span>About/Band</span></a>
+        <a href="tour.html" class="nav-btn"><i class="fa-solid fa-ticket"></i><span>Concerts</span></a>
+        <a href="loja.html" class="nav-btn"><i class="fa-solid fa-shop"></i><span>Store</span></a>
+        <a href="contactos.html" class="nav-btn"><i class="fa-solid fa-address-book"></i><span>Contacts</span></a>
+    </div>
+</header>
+
+<main class="albums-main">
+
+    <!-- HERO -->
+    <section class="albums-hero albums-fade">
+        <h2 class="albums-hero-title">Discography Highlights</h2>
+        <p class="albums-hero-text">
+            Explore the most iconic albums from Gym Class Heroes — from their early days to their biggest hits.
+        </p>
+    </section>
+
+    <!-- GRID DE ÁLBUNS -->
+    <section class="albums-grid">
+
+        <!-- 1) For The Kids (2001) -->
+        <article class="albums-card albums-fade" data-album="for-the-kids">
+            <img src="Imagens/cd1.jpg" alt="For The Kids" class="albums-img">
+            <div class="albums-card-body">
+                <h3 class="albums-card-title">For The Kids</h3>
+                <p class="albums-card-year">2001</p>
+                <p class="albums-card-desc">
+                    The band’s early release that helped define their eclectic sound and underground following.
+                </p>
+                <button class="albums-btn" data-open="for-the-kids">Ver Soundtracks</button>
+            </div>
+        </article>
+
+        <!-- 2) The Papercut Chronicles (2005) -->
+        <article class="albums-card albums-fade" data-album="papercut-chronicles">
+            <img src="Imagens/cd4.jpg" alt="The Papercut Chronicles" class="albums-img">
+            <div class="albums-card-body">
+                <h3 class="albums-card-title">The Papercut Chronicles</h3>
+                <p class="albums-card-year">2005</p>
+                <p class="albums-card-desc">
+                    A breakthrough record that showcased their storytelling, genre fusion, and lyrical depth.
+                </p>
+                <button class="albums-btn" data-open="papercut-chronicles">Ver Soundtracks</button>
+            </div>
+        </article>
+
+        <!-- 3) As Cruel As School Children (2006) -->
+        <article class="albums-card albums-fade" data-album="as-cruel">
+            <img src="Imagens/cd2.jpg" alt="As Cruel As School Children" class="albums-img">
+            <div class="albums-card-body">
+                <h3 class="albums-card-title">As Cruel As School Children</h3>
+                <p class="albums-card-year">2006</p>
+                <p class="albums-card-desc">
+                    Featuring hits like “Cupid’s Chokehold”, this album brought the band to mainstream attention.
+                </p>
+                <button class="albums-btn" data-open="as-cruel">Ver Soundtracks</button>
+            </div>
+        </article>
+
+        <!-- 4) The Quilt (2008) -->
+        <article class="albums-card albums-fade" data-album="the-quilt">
+            <img src="Imagens/cd3.jpg" alt="The Quilt" class="albums-img">
+            <div class="albums-card-body">
+                <h3 class="albums-card-title">The Quilt</h3>
+                <p class="albums-card-year">2008</p>
+                <p class="albums-card-desc">
+                    A colorful mix of collaborations and styles, expanding their sound even further.
+                </p>
+                <button class="albums-btn" data-open="the-quilt">Ver Soundtracks</button>
+            </div>
+        </article>
+
+        <!-- 5) The Papercut Chronicles II (2011) -->
+        <article class="albums-card albums-fade" data-album="papercut-chronicles-2">
+            <img src="Imagens/cd5.webp" alt="The Papercut Chronicles II" class="albums-img">
+            <div class="albums-card-body">
+                <h3 class="albums-card-title">The Papercut Chronicles II</h3>
+                <p class="albums-card-year">2011</p>
+                <p class="albums-card-desc">
+                    A return to their roots with modern production and some of their most iconic singles.
+                </p>
+                <button class="albums-btn" data-open="papercut-chronicles-2">Ver Soundtracks</button>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- MODAL -->
+    <div class="albums-overlay" id="albums-overlay">
+        <div class="albums-modal">
+            <button class="albums-close" id="albums-close">&times;</button>
+
+            <div class="albums-modal-header">
+                <h3 id="albums-modal-title"></h3>
+                <p id="albums-modal-year"></p>
+                <p id="albums-modal-label"></p>
+            </div>
+
+            <!-- PLAYER OU AVISO -->
+            <div id="albums-modal-player"></div>
+
+            <div class="albums-modal-body">
+                <ul id="albums-modal-tracklist"></ul>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Gym Class Heroes</h3>
+        <p>Official Fan Website — Made by Luis</p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/gymclassheroes/" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/gymclassheroes/" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/user/gymclassheroes" target="_blank"><i class="bi bi-youtube"></i></a>
+            <a href="https://open.spotify.com/intl-pt/artist/4IJczjB0fJ04gs4uvP0Fli" target="_blank"><i class="bi bi-spotify"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/scripts.js"></script>
+
+</body>
+</html>
